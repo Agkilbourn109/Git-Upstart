@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Git trial")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a47ef4acd42b59195378c59fe537eabcb5c49a3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Git trial")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Git trial")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
